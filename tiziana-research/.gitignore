@@ -1,0 +1,3 @@
+# Raw daily price series are licensed vendor data; keep them out of this public repo.
+# They are re-downloaded from Yahoo Finance when needed.
+*_daily_prices.csv
