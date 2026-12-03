@@ -49,8 +49,6 @@ def nice_lin_ticks(lo, hi, n=5):
 def fmt_price(v):
     if v >= 10:
         return f"${v:,.0f}"
-    if v >= 1:
-        return f"${v:,.2f}".rstrip("0").rstrip(".") if v != int(v) else f"${v:,.0f}"
     return f"${v:.2f}"
 
 
@@ -71,7 +69,7 @@ def load_prices(csv_path, start=None, end=None):
 
 
 def price_chart_svg(df, events, log=True, width=700, height=236, title=None):
-    ml, mr, mt, mb = 44, 14, 18, 26
+    ml, mr, mt, mb = 44, 62, 18, 26
     pw, ph = width - ml - mr, height - mt - mb
     d0, d1 = df["date"].iloc[0], df["date"].iloc[-1]
     lo, hi = df["close"].min(), df["close"].max()
@@ -99,8 +97,7 @@ def price_chart_svg(df, events, log=True, width=700, height=236, title=None):
     # baseline
     out.append(f'<line x1="{ml}" x2="{ml + pw}" y1="{mt + ph}" y2="{mt + ph}" stroke="{AXIS}" stroke-width="1"/>')
     # x ticks
-    years = d1.year - d0.year
-    if years >= 2:
+    if (d1 - d0).days > 3 * 365:
         xt = [pd.Timestamp(year=y, month=1, day=1) for y in range(d0.year + 1, d1.year + 1)]
         lab = lambda d: str(d.year)
     else:
@@ -122,9 +119,9 @@ def price_chart_svg(df, events, log=True, width=700, height=236, title=None):
     # end label
     ex, ey = fx(d1), fy(df["close"].iloc[-1])
     out.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="4" fill="{SERIES}" stroke="#ffffff" stroke-width="2"/>')
-    out.append(f'<text x="{ex - 7:.1f}" y="{ey - 8:.1f}" font-size="8.5" font-weight="600" fill="{INK}" text-anchor="end" '
-               f'paint-order="stroke" stroke="#ffffff" stroke-width="3">{fmt_price(df["close"].iloc[-1])} '
-               f'({d1.strftime("%-d %b %Y")})</text>')
+    out.append(f'<text x="{ex + 8:.1f}" y="{ey + 1:.1f}" font-size="8.5" font-weight="600" fill="{INK}">'
+               f'{fmt_price(df["close"].iloc[-1])}</text>')
+    out.append(f'<text x="{ex + 8:.1f}" y="{ey + 11:.1f}" font-size="7.5" fill="{INK2}">{d1.strftime("%-d %b %Y")}</text>')
     # events
     placed = []
     for ev in events:
@@ -154,12 +151,14 @@ NUMERIC = re.compile(r"^[\s$~≈<>+\-−–(]*[\d.,]+\s*(%|x|m|M|bn|B|k|K|pp)?\)
 
 
 def md_to_html(md_text):
-    r = subprocess.run(["pandoc", "-f", "gfm+footnotes", "-t", "html5", "--wrap=none"],
+    r = subprocess.run(["pandoc", "-f", "gfm-tex_math_dollars+footnotes", "-t", "html5", "--wrap=none"],
                        input=md_text, capture_output=True, text=True, check=True)
     return r.stdout
 
 
-def enhance(body_html, drop_headings=()):
+def enhance(body_html, drop_headings=(), col_widths=None):
+    """col_widths: {"Header one|Header two": [pct, pct, ...]} fixes column widths on any table
+    whose leading header cells start with those texts and whose column count matches."""
     soup = BeautifulSoup(body_html, "html.parser")
     # drop the report's own title H1 (the cover carries the title); if the report uses
     # further H1s as section heads, shift every heading down one level so they nest
@@ -187,6 +186,15 @@ def enhance(body_html, drop_headings=()):
     for t in soup.find_all("table"):
         wrap = soup.new_tag("div", attrs={"class": "tbl"})
         t.wrap(wrap)
+        heads = [th.get_text(" ", strip=True).lower() for th in t.find_all("th")]
+        for key, widths in (col_widths or {}).items():
+            keys = [k.strip().lower() for k in key.split("|")]
+            if len(widths) == len(heads) and all(h.startswith(k) for h, k in zip(heads, keys)):
+                cg = soup.new_tag("colgroup")
+                for w in widths:
+                    cg.append(soup.new_tag("col", attrs={"style": f"width:{w}%"}))
+                t.insert(0, cg)
+                t["class"] = t.get("class", []) + ["fixed"]
         rows = t.find_all("tr")
         body_rows = [r for r in rows if r.find("td")]
         ncols = max((len(r.find_all(["td", "th"])) for r in rows), default=0)
@@ -229,6 +237,17 @@ def enhance(body_html, drop_headings=()):
     return str(soup)
 
 
+def badge(fragment):
+    """Wrap ESTIMATE / ESTIMATES in text nodes (never attributes) in the .est badge, as the body does."""
+    soup = BeautifulSoup(fragment, "html.parser")
+    for s in list(soup.find_all(string=re.compile(r"\bESTIMATES?\b"))):
+        if s.parent and (s.parent.name in ("code", "pre") or "est" in (s.parent.get("class") or [])):
+            continue
+        new = re.sub(r"\b(ESTIMATES?)\b", r'<span class="est">\1</span>', html.escape(str(s), quote=False))
+        s.replace_with(BeautifulSoup(new, "html.parser"))
+    return str(soup)
+
+
 CSS = r"""
 @page { size: Letter; }
 * { box-sizing: border-box; }
@@ -250,7 +269,7 @@ strong { font-weight: 650; }
 .thesis h2, .sidebar h3 { margin-top: 0; }
 .thesis ul { padding-left: 11pt; }
 .thesis li { margin-bottom: 4pt; }
-.sidebar { font-size: 7.6pt; }
+.sidebar { font-size: 7.3pt; line-height: 1.32; }
 .sidebar .box { border: 0.6pt solid #c9d6ea; background: #f4f7fb; padding: 6pt 7pt; margin-bottom: 7pt; }
 .sidebar .box h3 { font-size: 7.4pt; letter-spacing: 0.06em; text-transform: uppercase; color: #0e3d7e; margin: 0 0 4pt; font-weight: 700; }
 .stance { font-size: 10pt; font-weight: 700; color: #0e3d7e; }
@@ -262,11 +281,20 @@ strong { font-weight: 650; }
 .ptrow .base { border-color: #0e3d7e; }
 .kd { width: 100%; border-collapse: collapse; }
 .kd td { padding: 2pt 0; border-bottom: 0.5pt solid #e1e7f0; vertical-align: top; }
-.kd td.v { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; padding-left: 6pt; }
+.kd td.v { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; padding-left: 6pt; white-space: nowrap; }
 .kd .src { color: #777; font-size: 6.4pt; font-weight: 400; display: block; }
 .next li { margin-bottom: 2.5pt; }
 .next .when { font-weight: 650; color: #0e3d7e; }
-figure.chart { margin: 8pt 0 0; break-inside: avoid; }
+figure.chart { margin: 10pt 0 10pt; break-inside: avoid; }
+figure.chart svg { max-width: 100%; height: auto; }
+.cats { margin-top: 2pt; break-inside: avoid; }
+.cats h2 { margin-top: 3pt; }
+.cats .tbl { margin: 3pt 0 3pt; }
+.cats td.mv { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cats th.mv { text-align: right; }
+.cats .cap { font-size: 6.8pt; color: #666; line-height: 1.35; margin: 0; }
+table.fixed { table-layout: fixed; }
+table.fixed th, table.fixed th.num { white-space: normal; }
 figure.chart .ct { font-size: 8.6pt; font-weight: 650; color: #191919; margin-bottom: 2pt; }
 figure.chart figcaption { font-size: 6.8pt; color: #666; margin-top: 2pt; line-height: 1.35; }
 .ev-key { font-size: 6.8pt; color: #444; columns: 2; column-gap: 14pt; margin-top: 3pt; }
@@ -280,7 +308,7 @@ h4 { font-size: 8.6pt; margin: 7pt 0 3pt; break-after: avoid; }
 table { width: 100%; border-collapse: collapse; font-size: 7.15pt; line-height: 1.32; }
 thead { display: table-header-group; }
 th { background: #0e3d7e; color: #fff; font-weight: 600; text-align: left; padding: 3.5pt 4pt; vertical-align: bottom; }
-td { padding: 3pt 4pt; border-bottom: 0.5pt solid #e3e3e3; vertical-align: top; overflow-wrap: anywhere; }
+td { padding: 3pt 4pt; border-bottom: 0.5pt solid #e3e3e3; vertical-align: top; overflow-wrap: break-word; }
 tbody tr:nth-child(even) td { background: #f6f8fb; }
 tr { break-inside: avoid; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -293,31 +321,90 @@ hr { border: 0; border-top: 0.5pt solid #c2c2c2; margin: 9pt 0; }
 .longurl { overflow-wrap: anywhere; word-break: break-all; }
 section.footnotes, .footnotes { font-size: 6.8pt; color: #444; }
 .sources li, .refs li { font-size: 6.9pt; overflow-wrap: anywhere; }
-.disclaimer { margin-top: 12pt; font-size: 6.6pt; color: #666; border-top: 0.5pt solid #c2c2c2; padding-top: 5pt; }
+th .est { background: rgba(255,255,255,0.18); color: #fff; }
+.refs { break-before: page; }
+.refs ol { columns: 2; column-gap: 12pt; font-size: 6.4pt; line-height: 1.24; padding-left: 0; color: #333; }
+.refs li { break-inside: avoid; margin: 0 0 1.2pt 19pt; overflow-wrap: anywhere; }
+.refs-note { font-size: 7pt; color: #666; }
+.thesis li a, .kd a { color: #1b64be; }
+.disclaimer { margin-top: 12pt; font-size: 6.6pt; color: #666; border-top: 0.5pt solid #c2c2c2; padding-top: 5pt; break-inside: avoid; }
 """
 
 
 def build(report_md, cover_json, out_html, prices_csv=None):
     cover = json.loads(Path(cover_json).read_text())
     md = Path(report_md).read_text()
-    body = enhance(md_to_html(md), cover.get("drop_headings", []))
+    body = enhance(md_to_html(md), cover.get("drop_headings", []), cover.get("col_widths"))
 
-    chart_html = ""
-    if prices_csv and Path(prices_csv).exists() and cover.get("chart"):
-        ch = cover["chart"]
+    def figure(ch, svg_name):
         df = load_prices(prices_csv, ch.get("start"), ch.get("end"))
-        svg = price_chart_svg(df, ch.get("events", []), log=ch.get("log", True), title=ch.get("title"))
-        Path(out_html).with_name("price_chart.svg").write_text(svg)
+        svg = price_chart_svg(df, ch.get("events", []), log=ch.get("log", True), title=ch.get("title"),
+                              width=ch.get("width", 700), height=ch.get("height", 236))
+        Path(out_html).with_name(svg_name).write_text(svg)
         key = "".join(f'<div><b>{html.escape(str(e["n"]))}</b> {e["label"]}</div>' for e in ch.get("events", []))
-        chart_html = (f'<figure class="chart"><div class="ct">{ch.get("title", "")}</div>{svg}'
-                      f'<div class="ev-key">{key}</div><figcaption>{ch.get("caption", "")}</figcaption></figure>')
+        return (f'<figure class="chart"><div class="ct">{ch.get("title", "")}</div>{svg}'
+                f'<div class="ev-key">{key}</div><figcaption>{ch.get("caption", "")}</figcaption></figure>')
 
+    have_prices = prices_csv and Path(prices_csv).exists()
+    # the lead price chart opens the body (page 2), right after the report's first paragraph
+    if have_prices and cover.get("chart"):
+        bsoup = BeautifulSoup(body, "html.parser")
+        chart_soup = BeautifulSoup(figure(cover["chart"], "price_chart.svg"), "html.parser")
+        first_p = bsoup.find("p")
+        if first_p is not None:
+            first_p.insert_after(chart_soup)
+        else:
+            bsoup.insert(0, chart_soup)
+        body = str(bsoup)
+    # extra charts placed inside the body, right after the first heading whose text starts with `after_heading`
+    if have_prices and cover.get("body_charts"):
+        bsoup = BeautifulSoup(body, "html.parser")
+        for i, ch in enumerate(cover["body_charts"], 1):
+            target = next((h for h in bsoup.find_all(["h2", "h3"])
+                           if h.get_text(strip=True).lower().startswith(ch["after_heading"].lower())), None)
+            if target is None:
+                print("WARN: heading not found for body chart:", ch["after_heading"])
+                continue
+            target.insert_after(BeautifulSoup(figure(ch, f"price_chart_{i}.svg"), "html.parser"))
+        body = str(bsoup)
+
+    # appendix: every distinct link cited in the cover and body, so citations survive printing
+    seen, items = set(), []
+    for a in BeautifulSoup(" ".join(cover["thesis"]) + cover.get("next_caption", "") + body,
+                           "html.parser").find_all("a", href=True):
+        href = a["href"]
+        if href.startswith("#") or href in seen:
+            continue
+        seen.add(href)
+        items.append(f'<li>{html.escape(a.get_text(" ", strip=True))}: <a href="{html.escape(href)}">{html.escape(href)}</a></li>')
+    appendix = (f'<section class="refs"><h2>Appendix: source links ({len(items)})</h2>'
+                f'<p class="refs-note">Every distinct link cited in this note, in order of first citation. Link text gives the source and date.</p>'
+                f'<ol>{"".join(items)}</ol></section>') if items else ""
     kd_rows = "".join(
-        f'<tr><td>{r[0]}</td><td class="v">{r[1]}' + (f'<span class="src">{r[2]}</span>' if len(r) > 2 and r[2] else "") + "</td></tr>"
+        f'<tr><td>{r[0]}' + (f'<span class="src">{r[2]}</span>' if len(r) > 2 and r[2] else "") + f'</td><td class="v">{r[1]}</td></tr>'
         for r in cover["key_data"])
     pt = cover["pt_range"]
-    next_items = "".join(f'<li><span class="when">{w}</span> — {e}</li>' for w, e in cover.get("next_catalysts", []))
-    thesis = "".join(f"<li>{b}</li>" for b in cover["thesis"])
+    thesis = badge("".join(f"<li>{b}</li>" for b in cover["thesis"]))
+
+    # next-catalysts table across the foot of the cover: timing, event, our odds, weighted day-0 move
+    cats = ""
+    if cover.get("next_catalysts"):
+        def mv_cls(v):
+            v = v.strip()
+            return "pos" if v.startswith("+") else "neg" if v[:1] in ("−", "-") else ""
+        hdr = cover.get("next_headers", ["Timing", "Catalyst", "Our probability (ESTIMATE)", "Weighted day-0 move (ESTIMATE)"])
+        widths = cover.get("next_widths", [20, 36, 30, 14])
+        cols = "".join(f'<col style="width:{w}%">' for w in widths)
+        rows = "".join(
+            f'<tr><td>{c["when"]}</td><td>{c["what"]}</td><td>{c["odds"]}</td>'
+            f'<td class="mv"><span class="{mv_cls(c["move"])}">{c["move"]}</span></td></tr>'
+            for c in cover["next_catalysts"])
+        cats = badge(
+            f'<section class="cats"><h2>{cover.get("next_title", "Next catalysts")}</h2>'
+            f'<div class="tbl"><table class="fixed"><colgroup>{cols}</colgroup><thead><tr>'
+            + "".join(f'<th class="mv">{h}</th>' if i == len(hdr) - 1 else f"<th>{h}</th>" for i, h in enumerate(hdr))
+            + f'</tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p class="cap">{cover.get("next_caption", "")}</p></section>')
 
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>{html.escape(cover['doc_title'])}</title><style>{CSS}</style></head><body>
@@ -336,10 +423,10 @@ def build(report_md, cover_json, out_html, prices_csv=None):
 <div><div class="lbl">Bull</div><div class="val">{pt['bull']}</div></div></div>
 <div class="stance-note">{pt.get('note', '')}</div></div>
 <div class="box"><h3>Key data</h3><table class="kd">{kd_rows}</table></div>
-<div class="box next"><h3>Next catalysts</h3><ul>{next_items}</ul></div>
 </aside></div>
-{chart_html}
+{cats}
 <main class="body">{body}
+{appendix}
 <div class="disclaimer">{cover.get('disclaimer', '')}</div></main>
 </body></html>"""
     page = re.sub(r"\bESTIMATE\)", 'ESTIMATE)', page)
