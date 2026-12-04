@@ -464,7 +464,7 @@ def build(report_md, cfg_json, out_html, tlsa_csv, xbi_csv):
     start12 = pd.Timestamp(cfg["perf_bases"]["12m"])
     mini = rebased_svg(tl[tl["date"] >= start12], xb[xb["date"] >= start12])
     side = f"""<aside class="side">
-<div class="rbox"><div><div class="k">Our rating</div><div class="v sell">{rb['rating']}</div></div>
+<div class="rbox"><div><div class="k">{cfg.get("rating_label", "Our rating")}</div><div class="v sell">{rb['rating']}</div></div>
 <div><div class="k">12-month price target</div><div class="v">{rb['pt']}</div></div>
 <div><div class="k">Price, 2 Dec 2026</div><div class="v">{rb['price']}</div></div>
 <div><div class="k">Downside to target</div><div class="v">{rb['downside']}</div></div></div>
@@ -566,7 +566,7 @@ def build(report_md, cfg_json, out_html, tlsa_csv, xbi_csv):
                 f'Link text gives the source and date.</p><ol>{"".join(items)}</ol></section>')
 
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<title>{esc(cfg['doc_title'])}</title><style>{CSS}</style></head><body>
+<title>{esc(cfg['doc_title'])}</title><style>{CSS}{cfg.get('extra_css', '')}</style></head><body>
 <div class="mast"><span>{cfg['kicker']}</span><span class="r">{cfg['mast_right']}</span></div>
 <div class="co">{cfg['company']}</div>
 <div class="hl">{cfg['headline']}</div>
