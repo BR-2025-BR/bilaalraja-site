@@ -1,0 +1,244 @@
+{
+ "doc_title": "Tiziana Life Sciences TLSA deep dive",
+ "kicker": "Equity research · Biotechnology · Deep dive",
+ "company": "Tiziana Life Sciences Ltd",
+ "ticker": "NASDAQ: TLSA",
+ "banner_right": "Data as of 2 December 2026<br>Reference price $1.00 (2 Dec close)",
+ "headline": "Tiziana's next raise lands before its readout",
+ "dek": "Intranasal anti-CD3 foralumab has one narrow randomized win. With $3.2M of cash at mid-year, holders will probably fund a 16-patient Alzheimer's readout before they see it. We value TLSA at $0.80, 20% below $1.00 (ESTIMATE).",
+ "thesis": [
+  "<b>Priced above the evidence.</b> Our probability-weighted 12-month value is <b>$0.80</b> (ESTIMATE: bear $0.35, base $0.75, bull $2.00), 20% below the $1.00 close on 2 Dec 2026 (<a href=\"https://query1.finance.yahoo.com/v8/finance/chart/TLSA?range=2y&interval=1d\">Yahoo Finance, 2 Dec 2026</a>). The two active brokers rate TLSA Buy: BTIG at $8 (<a href=\"https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-8-from-7-at-btig-thefly-news\">TipRanks/TheFly, 30 Nov 2026</a>) and Lucid at $10 (<a href=\"https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-10-from-9-at-lucid-capital-thefly-news\">TipRanks/TheFly, c. 1 Dec 2026</a>).",
+  "<b>One randomized win, at one dose.</b> INFORM-MS (48 patients) met its TSPO-PET imaging endpoint at 50 µg (p=0.0168), but the 100 µg arm and disability scores did not move (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm\">6-K, 2 Nov 2026</a>), and the stock fell 16.2% that day. Three open-label MSA patients then lifted it 38.0% (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026124655/ea031386701ex99-1.htm\">6-K, 30 Nov 2026</a>; moves are Yahoo close-to-close).",
+  "<b>A raise comes first.</b> Cash was $3.18M at 30 Jun 2026 against a $7.36M H1 operating outflow, and the directors disclose a going-concern uncertainty (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm\">H1 2026 interim, 16 Oct 2026</a>). We put a raise by end-February 2027 at about 85% (ESTIMATE), most likely around the 16 Jan 2027 expiry of 7.04M warrants struck at $1.50.",
+  "<b>The next binary test is small.</b> A 16-patient Alzheimer's Phase 2 is guided to read out in “Q1 2027” (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm\">6-K, 16 Oct 2026</a>), and only 0.4% of Alzheimer's candidates succeeded in 2002–2012 (<a href=\"https://link.springer.com/article/10.1186/alzrt269\">Cummings et al., 2014</a>). We weight the readout at about −21% on the day; $1.00 implies about a 36% chance of a clean result, against our 20% (ESTIMATE).",
+  "<b>News spikes fade.</b> Across 210 SEC-filed events since 2018, TLSA's median move over the 20 sessions after an event is negative in every category except insider buying (Yahoo daily closes against EDGAR filing dates, computed 3 Dec 2026).",
+  "<b>Founder control, weak disclosure.</b> Executive Chairman Gabriele Cerrone holds 34.93% (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026080178/ea029884501ex99-1.htm\">6-K, 22 Jul 2026</a>). His vehicle Planwise is owed 3.5–9% of any sale or licence of substantially all assets, and the company filed late-filing notices in six of the last seven years (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026051015/ea0287936-20f_tiziana.htm\">20-F FY2025, 1 May 2026</a>; <a href=\"https://data.sec.gov/submissions/CIK0001723069.json\">EDGAR filing index, 2 Dec 2026</a>)."
+ ],
+ "stance": "Negative risk/reward",
+ "stance_note": "High-risk option on the Q1 2027 Alzheimer's readout; not a broker rating (ESTIMATE).",
+ "pt_range": {
+  "bear": "$0.35",
+  "base": "$0.75",
+  "bull": "$2.00",
+  "note": "Weighted value $0.80 = 0.35 × $0.35 + 0.50 × $0.75 + 0.15 × $2.00. It turns on the Alzheimer's result and the next raise's price."
+ },
+ "key_data": [
+  [
+   "Price, 2 Dec 2026 close",
+   "$1.00",
+   "Yahoo Finance"
+  ],
+  [
+   "52-week closing range",
+   "$0.57 – $1.80",
+   "Yahoo, to 2 Dec 2026"
+  ],
+  [
+   "Market value / EV",
+   "$130M / $127M",
+   "ESTIMATE"
+  ],
+  [
+   "Shares / fully diluted",
+   "129.7M / 148.5M",
+   "ESTIMATE, from H1 2026 interim"
+  ],
+  [
+   "Cash, 30 Jun 2026",
+   "$3.18M",
+   "H1 2026 interim, 16 Oct 2026"
+  ],
+  [
+   "H1 2026 operating outflow",
+   "$7.36M",
+   "H1 2026 interim"
+  ],
+  [
+   "Book equity, 30 Jun 2026",
+   "−$2.75M",
+   "ESTIMATE, from H1 2026 interim"
+  ],
+  [
+   "Founder stake (Cerrone)",
+   "34.93%",
+   "6-K, 22 Jul 2026"
+  ]
+ ],
+ "next_catalysts": [
+  {
+   "when": "Dec 2026 – Feb 2027",
+   "what": "Equity raise; $1.50 warrants expire 16 Jan 2027",
+   "odds": "85% by end-Feb; 35% on benign terms",
+   "move": "−8.0%"
+  },
+  {
+   "when": "Late Dec 2026 – Feb 2027",
+   "what": "FDA decision on orphan designation in MSA",
+   "odds": "80% granted",
+   "move": "+3.4%"
+  },
+  {
+   "when": "Q1 2027 (guided)",
+   "what": "Alzheimer's Phase 2 topline, 16 patients",
+   "odds": "20% clean, 45% mixed, 35% negative",
+   "move": "−21%"
+  },
+  {
+   "when": "Apr – Jun 2027 likely",
+   "what": "Full INFORM-MS data at a congress",
+   "odds": "70% that the 50 µg PET effect holds",
+   "move": "−5.4%"
+  },
+  {
+   "when": "Q2 – Q3 2027",
+   "what": "FDA meeting on na-SPMS next steps",
+   "odds": "50% that FDA agrees a Phase 2b/3 design",
+   "move": "−5.0%"
+  },
+  {
+   "when": "H2 2028",
+   "what": "ALS BANYAN topline",
+   "odds": "40% safety plus Treg separation",
+   "move": "−5.6%"
+  }
+ ],
+ "chart": {
+  "title": "TLSA daily close, last 24 months (US$)",
+  "start": "2024-12-02",
+  "log": false,
+  "events": [
+   {
+    "date": "2025-05-06",
+    "n": 1,
+    "label": "Expanded-access PIRA PET data: +22.9%"
+   },
+   {
+    "date": "2025-08-11",
+    "n": 2,
+    "label": "MSA IND cleared: +11.8%, to $2.46"
+   },
+   {
+    "date": "2025-12-15",
+    "n": 3,
+    "label": "Marketed offering withdrawn: −10.7%"
+   },
+   {
+    "date": "2026-01-16",
+    "n": 4,
+    "label": "Insider-led $8.8M raise at $1.25: +15.9%"
+   },
+   {
+    "date": "2026-05-21",
+    "n": 5,
+    "label": "INFORM-MS fully enrolled: −9.3%"
+   },
+   {
+    "date": "2026-09-17",
+    "n": 6,
+    "label": "KAIMRC memorandum: +26.0%"
+   },
+   {
+    "date": "2026-11-02",
+    "n": 7,
+    "label": "INFORM-MS topline: −16.2%",
+    "pos": "below"
+   },
+   {
+    "date": "2026-11-30",
+    "n": 8,
+    "label": "MSA three-patient data: +38.0%"
+   }
+  ],
+  "caption": "Source: Yahoo Finance daily closes (chart API, retrieved 2–3 Dec 2026); event dates from SEC EDGAR 6-K filings. Day-0 moves are close-to-close on the same series, as in the history table.",
+  "width": 700,
+  "height": 236
+ },
+ "body_charts": [
+  {
+   "after_heading": "History of share-price moves on news",
+   "title": "TLSA daily close since the Nasdaq listing, in current shares (US$, log scale)",
+   "log": true,
+   "events": [
+    {
+     "date": "2018-11-20",
+     "n": 1,
+     "label": "Nasdaq ADS listing; first close $1.67 split-adjusted"
+    },
+    {
+     "date": "2020-03-11",
+     "n": 2,
+     "label": "About $10M ADS offering: +95.5%"
+    },
+    {
+     "date": "2020-07-31",
+     "n": 3,
+     "label": "All-time closing high $6.99; $57.25M offering: +41.2%"
+    },
+    {
+     "date": "2021-10-21",
+     "n": 4,
+     "label": "Bermuda scheme effective: −9.6%"
+    },
+    {
+     "date": "2022-03-10",
+     "n": 5,
+     "label": "First SPMS expanded-access patient: +31.5%"
+    },
+    {
+     "date": "2023-08-15",
+     "n": 6,
+     "label": "AD IND cleared: +36.7%"
+    },
+    {
+     "date": "2024-03-27",
+     "n": 7,
+     "label": "All-time closing low $0.42",
+     "pos": "below"
+    },
+    {
+     "date": "2024-07-24",
+     "n": 8,
+     "label": "Fast Track in na-SPMS: +11.1%"
+    },
+    {
+     "date": "2026-11-02",
+     "n": 9,
+     "label": "INFORM-MS topline: −16.2%",
+     "pos": "below"
+    },
+    {
+     "date": "2026-11-30",
+     "n": 10,
+     "label": "MSA three-patient data: +38.0%"
+    }
+   ],
+   "caption": "Source: Yahoo Finance daily closes, retrieved 2–3 Dec 2026, adjusted for the October 2019 and July 2020 ADS ratio changes (factors 4.998 and 2.499) so all prices are per current common share; event dates from SEC EDGAR."
+  }
+ ],
+ "disclaimer": "Compiled on 3 December 2026 from public SEC filings, company releases, ClinicalTrials.gov records and Yahoo Finance prices, with the help of an AI research assistant. This is not investment advice and not a broker rating. Every forward-looking figure is an estimate and is labelled ESTIMATE; computed price moves are close-to-close on Yahoo daily closes. Check figures against the cited primary sources before relying on them.",
+ "next_title": "Next catalysts (probabilities, moves and unguided timing are ESTIMATES)",
+ "next_headers": [
+  "Timing",
+  "Catalyst",
+  "Our probability",
+  "Weighted day-0 move"
+ ],
+ "next_widths": [
+  20,
+  36,
+  30,
+  14
+ ],
+ "next_caption": "From the catalyst scenario table; each weighted move blends the success and failure day-0 moves from the $1.00 close. Alzheimer's guidance: <a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm\">6-K, 16 Oct 2026</a>; we expect late Feb – Apr 2027, with about a 45% chance it slips past 31 Mar. Warrant terms: <a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm\">H1 2026 interim, 16 Oct 2026</a>. Orphan request filed 30 Sep 2026 (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026104868/ea030718801ex99-1.htm\">6-K, 30 Sep 2026</a>).",
+ "col_widths": {
+  "Catalyst|Expected timing": [
+   12,
+   15,
+   13,
+   11,
+   13,
+   9,
+   27
+  ]
+ }
+}

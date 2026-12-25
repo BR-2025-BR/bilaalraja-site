@@ -1,0 +1,327 @@
+{
+  "doc_title": "Tiziana Life Sciences (TLSA): Sell, PT $0.80. Equity research note by Bilaal Raja, 3 December 2026",
+  "author": "Bilaal Raja",
+  "dept": "Independent Equity Research",
+  "date_long": "3 December 2026",
+  "company": "Tiziana Life Sciences",
+  "headline": "Sell: A Raise Lands Before the 16‑Patient Alzheimer's Readout",
+  "summary": "I rate Tiziana Sell with a 12-month price target of $0.80 (ESTIMATE), 20% below the $1.00 close on 2 Dec 2026 ([Yahoo Finance, 2 Dec 2026](https://query1.finance.yahoo.com/v8/finance/chart/TLSA?range=2y&interval=1d)). Intranasal anti-CD3 foralumab has one narrow randomized win, cash covered about 2.6 months of burn at mid-year ([H1 2026 interim, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm)), and I expect holders to fund a discounted raise before a 16-patient Alzheimer's Phase 2 reads out in Q1 2027 ([6-K, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm)). The two active brokers, BTIG at $8 ([TipRanks/TheFly, 30 Nov 2026](https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-8-from-7-at-btig-thefly-news)) and Lucid at $10 ([TipRanks/TheFly, c. 1 Dec 2026](https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-10-from-9-at-lucid-capital-thefly-news)), sit far above my $2.00 bull case. On my scenario values, the $1.00 price implies about a 36% chance of a clean Alzheimer's result against my 20% (ESTIMATE), so I treat TLSA as a high-risk option on that readout with negative 12-month risk/reward.",
+  "bullets_p1": [
+    "**Foralumab's only randomized win came at one dose, on an imaging endpoint.** INFORM-MS (48 patients) met its TSPO-PET endpoint at 50 µg (p=0.0168), but the 100 µg arm and disability scores did not move ([6-K, 2 Nov 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm)), and the stock fell 16.2% that day. Three open-label patients with multiple system atrophy (MSA) then lifted it 38.0% on 30 Nov ([6-K, 30 Nov 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026124655/ea031386701ex99-1.htm); moves are Yahoo close-to-close). Every efficacy signal so far rests on one PET method, read by one academic imaging programme, so I treat the data as hypothesis-generating.",
+    "**A raise comes first: cash covered about 2.6 months of burn at mid-year.** Cash was $3.18M at 30 Jun 2026 against a $7.36M first-half operating outflow and $13.12M of payables and accruals, and the directors disclose a going-concern uncertainty ([H1 2026 interim, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm)). I put a raise by end-February 2027 at about 85% (ESTIMATE), most likely around the 16 Jan 2027 expiry of 7.04M warrants struck at $1.50. A $15–25M raise at $0.80–0.85 would add 14–24% to the share count before warrants (ESTIMATE; Figure {fig:dil}).",
+    "**The next binary test is a 16-patient Alzheimer's trial with a poor base rate.** The Phase 2 is guided to read out in “Q1 2027” ([6-K, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm)), and only 0.4% of Alzheimer's drug candidates succeeded in 2002–2012 ([Cummings et al., 2014](https://link.springer.com/article/10.1186/alzrt269)). I weight the readout at about −21% on the day: +35% if clean (20%), −20% if mixed (45%) and −55% if negative (35%), all ESTIMATES (Figure {fig:cat}).",
+    "**News spikes fade, which argues against chasing the 38% MSA rally.** Across 210 SEC-filed events since 2018, TLSA's median move over the 20 sessions after an event is negative in every category except insider buying (Yahoo daily closes against EDGAR filing dates, computed 3 Dec 2026; Figure {fig:ev}). The positive skew sits in events the company controls, such as designations and open-label updates, while randomized readouts, financing terms and FDA meetings carry negative expected value."
+  ],
+  "bullets_p3": [
+    "**Founder control and weak disclosure argue for a discount, not a premium.** Executive Chairman Gabriele Cerrone holds 34.93% ([6-K, 22 Jul 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026080178/ea029884501ex99-1.htm)). His vehicle Planwise is owed 3.5–9% of any sale or licence of substantially all assets, and the company filed late-filing notices in six of the last seven years ([20-F FY2025, 1 May 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026051015/ea0287936-20f_tiziana.htm); [EDGAR filing index, 2 Dec 2026](https://data.sec.gov/submissions/CIK0001723069.json)).",
+    "**The Street's $8 and $10 targets rest on assumptions I cannot support.** Reverse-engineering Lucid's earlier $9 target requires about $2B of peak na-SPMS sales, a 35% likelihood of approval, a 10% discount rate, full ownership of the economics and no dilution (ESTIMATE), whereas published benchmarks put the likelihood of approval from Phase II at 12.3% for neurology ([Selborne Research, undated](https://selborneresearch.com/guides/healthcare/clinical-trial-success-by-therapeutic-area/)). No broker target set on TLSA since 2020 has been reached on a closing basis (Yahoo, computed)."
+  ],
+  "side": {
+    "rating": "Sell",
+    "tickers": "TLSA, TLSA US",
+    "price": "Price (2 Dec 26): $1.00",
+    "pt": "Price Target (Dec-27): $0.80",
+    "rnote": "My rating and target, not a broker's; the target is an ESTIMATE.",
+    "sector": "US Biotechnology",
+    "analyst": [
+      "Bilaal Raja",
+      "Independent research"
+    ],
+    "catalysts": [
+      [
+        "Equity raise (about 85% by end-Feb)",
+        "Dec 26 – Feb 27"
+      ],
+      [
+        "7.04M $1.50 warrants expire",
+        "16 Jan 27"
+      ],
+      [
+        "FDA orphan decision, MSA",
+        "Late Dec 26 – Feb 27"
+      ],
+      [
+        "Alzheimer's Ph2 topline (n=16)",
+        "Q1 27, guided"
+      ],
+      [
+        "Full INFORM-MS data",
+        "Apr – Jun 27"
+      ],
+      [
+        "FDA meeting on na-SPMS",
+        "Q2 27"
+      ],
+      [
+        "Nasdaq bid-price notice (about 55%)",
+        "Contingent"
+      ]
+    ],
+    "catalyst_note": "Timing and probabilities are my ESTIMATES, except the guided Alzheimer's quarter ([6-K, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm)) and the warrant expiry ([H1 2026 interim](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm)).",
+    "street": [
+      [
+        "BTIG",
+        "Buy",
+        "$8",
+        "30 Nov 26"
+      ],
+      [
+        "Lucid",
+        "Buy",
+        "$10",
+        "c. 1 Dec 26"
+      ]
+    ],
+    "street_note": "[TipRanks/TheFly, 30 Nov 2026](https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-8-from-7-at-btig-thefly-news); [TipRanks/TheFly, c. 1 Dec 2026](https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-10-from-9-at-lucid-capital-thefly-news). Three dormant Buy ratings date from 2021–22 (Figure {fig:cov})."
+  },
+  "p1_sources": "Sources for the sidebar: company filings on SEC EDGAR and TipRanks/TheFly, as linked. Prices are Yahoo Finance daily closes to 2 Dec 2026. Estimates are labelled ESTIMATE.",
+  "p1_see": "See page {disc_page} for disclosures and rating definitions.",
+  "p1_statement": "This is independent research written by Bilaal Raja. It is not produced by, or affiliated with, any bank or broker, and it is not investment advice. Check figures against the cited primary sources before relying on them.",
+  "p2_thesis": [
+    "**I rate TLSA Sell.** At $1.00, Tiziana is priced for more success with intranasal foralumab than its evidence or its balance sheet supports. My view rests on sequence: 1) the company must raise money before its next binary readout, with $3.18M of cash at 30 June 2026 against a $7.36M half-year operating outflow ([H1 2026 interim, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm)); 2) that readout is a 16-patient, single-site Alzheimer's Phase 2 ([ClinicalTrials.gov NCT06489548, updated 12 Feb 2026](https://clinicaltrials.gov/study/NCT06489548)) in a disease where only 0.4% of candidates succeeded in 2002–2012; and 3) TLSA's news spikes have faded within 20 sessions in every event category except insider buying. Holders are therefore likely to fund the readout before they see it, at a discount.",
+    "**Dec 2027 price target $0.80 (ESTIMATE).** I weight three 12-month scenarios. Bear, $0.35 (35%): a negative Alzheimer's readout, or a mixed one read as failure, and about $20M raised at $0.60. Base, $0.75 (50%): a mixed readout and about $20M raised at $0.85. Bull, $2.00 (15%): a clean drug-versus-placebo PET result, about $25M raised at $1.50 and the warrants exercised. The weighted value is 0.35 × $0.35 + 0.50 × $0.75 + 0.15 × $2.00 = $0.7975, or about $0.80 (ESTIMATE). At an EV of about $127M, TLSA trades at roughly 2.7 times the ~$48M median EV of single-asset neurology peers (ESTIMATE). The result turns on one probability: each 10 points on a clean Alzheimer's result moves my value by about $0.12 (Figure {fig:sens})."
+  ],
+  "company_data": [
+    [
+      "Shares outstanding (M)",
+      "129.66",
+      true
+    ],
+    [
+      "Fully diluted shares (M)",
+      "148.5",
+      true
+    ],
+    [
+      "52-week closing range ($)",
+      "0.57–1.80",
+      false
+    ],
+    [
+      "Market cap ($M)",
+      "129.7",
+      true
+    ],
+    [
+      "Enterprise value ($M)",
+      "127.4",
+      true
+    ],
+    [
+      "Cash, 30 Jun 2026 ($M)",
+      "3.18",
+      false
+    ],
+    [
+      "30-day avg volume (shares)",
+      "{vol30}",
+      false
+    ],
+    [
+      "30-day avg value ($M)",
+      "{val30}",
+      false
+    ],
+    [
+      "Volatility, 252-day",
+      "{vol252}",
+      false
+    ],
+    [
+      "Founder stake (Cerrone)",
+      "34.93%",
+      false
+    ],
+    [
+      "Exchange",
+      "Nasdaq CM",
+      false
+    ],
+    [
+      "Domicile",
+      "Bermuda",
+      false
+    ],
+    [
+      "Buy|Hold|Sell (active)",
+      "2|0|0",
+      false
+    ]
+  ],
+  "checks": {
+    "vol30": 531110,
+    "val30": 410100,
+    "vol252": 101
+  },
+  "table_keys": {
+    "Firm|Status": "cov",
+    "Catalyst|Expected timing": "cattab",
+    "12-month scenario": "scentab",
+    "Risk|Evidence": "risktab"
+  },
+  "drop_tables": [
+    "Item|Value"
+  ],
+  "drop_paragraph_prefixes": [
+    "Investment thesis."
+  ],
+  "p2_sources": "Sources: Yahoo Finance daily closes for TLSA and XBI to 2 Dec 2026 ([Yahoo Finance chart API](https://query1.finance.yahoo.com/v8/finance/chart/TLSA?range=2y&interval=1d)); [H1 2026 interim](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm) (16 Oct 2026), [20-F FY2025](https://www.sec.gov/Archives/edgar/data/1723069/000121390026051015/ea0287936-20f_tiziana.htm) (1 May 2026) and [20-F FY2024](https://www.sec.gov/Archives/edgar/data/1723069/000121390025040218/ea0239559-20f_tiziana.htm) (6 May 2025); [6-K, 22 Jul 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026080178/ea029884501ex99-1.htm) for the founder's stake; [Form 4, filed 29 Sep 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026104755/) for the share count. Returns run from 2 Nov, 2 Sep and 3 Jun 2026 and 2 Dec 2025, the note's windows; relative returns are against XBI. FY24 G&A was not found; equity is total assets less total liabilities; ratios are my calculations.",
+  "sens": {
+    "a": 0.549,
+    "b": 1.2375,
+    "mine": 0.2,
+    "price": 1.0,
+    "pmax": 0.55,
+    "title": "$1.00 implies about a 36% chance of a clean Alzheimer's result; I use 20%",
+    "sub": "Probability-weighted 12-month value per share against the probability of a clean Alzheimer's result, with the mixed outcome held at 45% (ESTIMATE)",
+    "source": "my ESTIMATES: value = $0.549 + $1.2375 × P(clean), from the scenario values in this note."
+  },
+  "fin_data": {
+    "FY24A": {
+      "rd": 5200,
+      "ga": null,
+      "oploss": null,
+      "fv": -1760,
+      "net": -11900,
+      "ocf": -1526,
+      "icf": -71,
+      "fcf": 4505,
+      "cash": 3724,
+      "shares": 111462.617,
+      "months": 12,
+      "approx": [
+        "rd",
+        "fv",
+        "net"
+      ]
+    },
+    "FY25A": {
+      "rd": 10279,
+      "ga": 10853,
+      "oploss": -21132,
+      "fv": 2333,
+      "net": -18431,
+      "ocf": -12847,
+      "icf": 3043,
+      "fcf": 10006,
+      "cash": 4010,
+      "shares": 120507.401,
+      "months": 12
+    },
+    "1H25A": {
+      "rd": 3243,
+      "ga": 5943,
+      "oploss": -9186,
+      "fv": 3028,
+      "net": -5632,
+      "ocf": -6823,
+      "icf": 2880,
+      "fcf": 7360,
+      "cash": 7251,
+      "shares": null,
+      "months": 6
+    },
+    "1H26A": {
+      "rd": 6431,
+      "ga": 4943,
+      "oploss": -11374,
+      "fv": -1206,
+      "net": -12387,
+      "ocf": -7356,
+      "icf": -60,
+      "fcf": 6511,
+      "cash": 3178,
+      "shares": 128028.624,
+      "months": 6
+    }
+  },
+  "bs_data": {
+    "30 Jun 25": {
+      "cash": 7251,
+      "rpr": 4876,
+      "prep": 517,
+      "tax": null,
+      "tca": 12716,
+      "inv": 3731,
+      "ta": 16597,
+      "pay": 7177,
+      "trade": 5479,
+      "accr": 1698,
+      "tl": 7397
+    },
+    "31 Dec 25": {
+      "cash": 4010,
+      "rpr": 3984,
+      "prep": 459,
+      "tax": null,
+      "tca": 8552,
+      "inv": 2444,
+      "ta": 11495,
+      "pay": 10460,
+      "trade": 7173,
+      "accr": 3287,
+      "tl": 11443
+    },
+    "30 Jun 26": {
+      "cash": 3178,
+      "rpr": 4183,
+      "prep": 1941,
+      "tax": 135,
+      "tca": 9437,
+      "inv": 1238,
+      "ta": 11660,
+      "pay": 13120,
+      "trade": 10475,
+      "accr": 2645,
+      "tl": 14407
+    }
+  },
+  "bs_for_period": {
+    "FY25A": "31 Dec 25",
+    "1H25A": "30 Jun 25",
+    "1H26A": "30 Jun 26"
+  },
+  "itvr": {
+    "heading": "Investment Thesis, Valuation and Risks",
+    "co": "Tiziana Life Sciences",
+    "tag": "(Sell; Price Target: $0.80)",
+    "thesis": "**I rate TLSA Sell.** At $1.00, Tiziana is priced for more success with intranasal foralumab than its evidence or its balance sheet supports. Its only randomized data, from the 48-patient INFORM-MS Phase 2a in non-active secondary progressive multiple sclerosis (na-SPMS), met a PET-imaging endpoint at 50 µg (p=0.0168), but the 100 µg arm and disability scores did not move ([6-K, 2 Nov 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm)). Cash was $3.18M at 30 June 2026 against a $7.36M half-year operating outflow, and the directors disclose a going-concern uncertainty ([H1 2026 interim, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm)). I therefore expect holders to fund a discounted raise, which I put at about 85% likely by end-February 2027 (ESTIMATE), before a 16-patient Alzheimer's Phase 2 reads out in Q1 2027 ([6-K, 16 Oct 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm)).",
+    "valuation": "**Dec 2027 price target $0.80 (ESTIMATE).** My target is the probability-weighted value of three 12-month scenarios: bear $0.35 (35%), base $0.75 (50%) and bull $2.00 (15%), or 0.35 × $0.35 + 0.50 × $0.75 + 0.15 × $2.00 = $0.7975 (ESTIMATE). The scenarios turn mainly on the Alzheimer's readout and the price of the coming raise, and the share counts assume new stock is issued at the stated prices. The base value sits close to my risk-adjusted NPV of foralumab, about $0.62 a share before corporate costs (ESTIMATE). As a cross-check, applying the ~$48M median EV of single-asset neurology peers to TLSA gives about $0.39 a share (ESTIMATE).",
+    "risks": "Upside risks to my Sell rating and $0.80 price target include: 1) a clean drug-versus-placebo PET result in Alzheimer's, which I put at about 20% and worth about +35% on the day; 2) a partnering deal from the KAIMRC memorandum ([6-K, 17 Sep 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026100742/ea030581601ex99-1.htm)) or the BIO-Europe talks ([Proactive, Nov 2026](https://www.proactiveinvestors.com/companies/news/1101439/tiziana-life-sciences-to-advance-foralumab-partnering-talks-at-bio-europe-2026-1101439.html)), about 10%; 3) a takeover, about 2%, given the anti-CD3 precedent of Sanofi's purchase of Provention ([Sanofi, 13 Mar 2023](https://www.sanofi.com/en/media-room/press-releases/2023/2023-03-13-06-00-00-2625367)); and 4) another insider-led raise near the market price, like January 2026's, after which the stock rose 15.9% ([6-K, 16 Jan 2026](https://www.sec.gov/Archives/edgar/data/1723069/000121390026004888/ea027314601ex99-1_tiziana.htm)). All probabilities are ESTIMATES."
+  },
+  "fin_source": "Source: company reports: [20-F FY2024](https://www.sec.gov/Archives/edgar/data/1723069/000121390025040218/ea0239559-20f_tiziana.htm) (6 May 2025), [20-F FY2025](https://www.sec.gov/Archives/edgar/data/1723069/000121390026051015/ea0287936-20f_tiziana.htm) (1 May 2026) and the [H1 2026 interim](https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm) (16 Oct 2026), which gives the 1H25 and FY25 comparatives. Notes: US$000 except where stated; fiscal year ends December. A = reported; D = derived, FY2025 less 1H25. ~ marks FY2024 figures available only to the nearest $0.1M; the FY2024 G&A split was not found. Balance-sheet rows are selected lines, with totals as reported. Equity, other items and the ratios are my calculations. I do not forecast the P&L: my valuation is scenario-based.",
+  "disclosures": {
+    "statement": "**Author's statement:** I, Bilaal Raja, wrote this note. The views in it are my own, and the rating and price target reflect my personal assessment of Tiziana Life Sciences and its shares as at 3 December 2026.",
+    "items": [
+      "**Independence:** This is independent research. It is not produced, reviewed or approved by any bank, broker or research provider, and the rating and price target are mine, not a broker's.",
+      "**Sources:** Public SEC filings, company releases, ClinicalTrials.gov records, published papers, news outlets and Yahoo Finance daily prices, each cited with its date where it is used. Every link is listed in the appendix.",
+      "**Estimates:** Every forward-looking figure, probability and scenario value is my estimate and is labelled ESTIMATE. Share-price moves are computed close-to-close from Yahoo Finance daily closes and supersede news-reported moves where the two differ.",
+      "**Data as of:** Prices are as of the 2 December 2026 close, and filings are those available on SEC EDGAR by that date.",
+      "**Not investment advice:** This note is for discussion and education only. It is not an offer or a solicitation to buy or sell any security, and it does not take account of any reader's objectives or circumstances. Check figures against the cited primary sources before relying on them."
+    ],
+    "history_title": "Tiziana Life Sciences (TLSA) price chart and rating history",
+    "history_rows": [
+      [
+        "03-Dec-26",
+        "Sell",
+        "1.00",
+        "0.80"
+      ]
+    ],
+    "history_label": "Sell $0.80",
+    "history_source": "Source: Yahoo Finance daily closes ([Yahoo Finance chart API, retrieved 2–3 Dec 2026](https://query1.finance.yahoo.com/v8/finance/chart/TLSA?range=2y&interval=1d)); the rating and price target are from this note. The price shown is the 2 December 2026 close, the last before the note's date.",
+    "ratings": "**Explanation of ratings:** I rate a stock on its expected 12-month return from the reference price to my price target. **Buy:** expected return above +10%. **Hold:** expected return between −10% and +10%. **Sell:** expected return below −10%. My $0.80 target is 20% below the $1.00 reference price, hence Sell. The target is a probability-weighted value, so within 12 months the price can fall well below it or rise well above it."
+  },
+  "header": {
+    "left1": "Tiziana Life Sciences (TLSA)",
+    "left2": "Sell · Price target $0.80",
+    "mid1": "Independent Equity Research",
+    "mid2": "3 December 2026",
+    "brand": "Bilaal Raja",
+    "foot": "Independent research, not investment advice. Estimates are labelled ESTIMATE."
+  },
+  "pdf_meta": {
+    "author": "Bilaal Raja",
+    "subject": "Tiziana Life Sciences (TLSA): Sell, 12-month price target $0.80"
+  }
+}

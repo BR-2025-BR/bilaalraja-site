@@ -1,0 +1,391 @@
+{
+ "doc_title": "Tiziana Life Sciences (TLSA): Sell, PT $0.80. Equity research note by Bilaal Raja, 3 December 2026",
+ "as_of": "2026-12-02",
+ "kicker": "Equity Research · Biotechnology",
+ "mast_right": "<b>Bilaal Raja</b> · 3 December 2026 · Data as of 2 December 2026",
+ "company": "Tiziana Life Sciences (TLSA)",
+ "headline": "Sell: a raise lands before the 16-patient Alzheimer's readout; PT $0.80",
+ "lead": "I rate Tiziana Sell with a 12-month price target of $0.80 (ESTIMATE), 20% below the $1.00 close on 2 Dec 2026 (<a href=\"https://query1.finance.yahoo.com/v8/finance/chart/TLSA?range=2y&interval=1d\">Yahoo Finance, 2 Dec 2026</a>). Intranasal anti-CD3 foralumab has one narrow randomized win, cash covered about 2.6 months of burn at mid-year (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm\">H1 2026 interim, 16 Oct 2026</a>), and I expect holders to fund a discounted raise before a 16-patient Alzheimer's Phase 2 reads out in Q1 2027 (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm\">6-K, 16 Oct 2026</a>). The two active brokers, BTIG at $8 (<a href=\"https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-8-from-7-at-btig-thefly-news\">TipRanks/TheFly, 30 Nov 2026</a>) and Lucid at $10 (<a href=\"https://www.tipranks.com/news/the-fly/tiziana-life-sciences-price-target-raised-to-10-from-9-at-lucid-capital-thefly-news\">TipRanks/TheFly, c. 1 Dec 2026</a>), sit far above my $2.00 bull case.",
+ "paragraphs": [
+  "<b>One randomized win, at one dose.</b> INFORM-MS (48 patients) met its TSPO-PET imaging endpoint at 50 µg (p=0.0168), but the 100 µg arm and disability scores did not move (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm\">6-K, 2 Nov 2026</a>), and the stock fell 16.2% that day. Three open-label MSA patients then lifted it 38.0% (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026124655/ea031386701ex99-1.htm\">6-K, 30 Nov 2026</a>; moves are Yahoo close-to-close).",
+  "<b>A raise comes first.</b> Cash was $3.18M at 30 Jun 2026 against a $7.36M H1 operating outflow, and the directors disclose a going-concern uncertainty (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm\">H1 2026 interim, 16 Oct 2026</a>). I put a raise by end-February 2027 at about 85% (ESTIMATE), most likely around the 16 Jan 2027 expiry of 7.04M warrants struck at $1.50.",
+  "<b>The next binary test is small.</b> A 16-patient Alzheimer's Phase 2 is guided to read out in “Q1 2027” (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110008/ea030884501ex99-1.htm\">6-K, 16 Oct 2026</a>), and only 0.4% of Alzheimer's candidates succeeded in 2002–2012 (<a href=\"https://link.springer.com/article/10.1186/alzrt269\">Cummings et al., 2014</a>). I weight the readout at about −21% on the day; $1.00 implies about a 36% chance of a clean result, against my 20% (ESTIMATE).",
+  "<b>News spikes fade.</b> Across 210 SEC-filed events since 2018, TLSA's median move over the 20 sessions after an event is negative in every category except insider buying (Yahoo daily closes against EDGAR filing dates, computed 3 Dec 2026; Exhibit 3).",
+  "<b>Founder control, weak disclosure.</b> Executive Chairman Gabriele Cerrone holds 34.93% (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026080178/ea029884501ex99-1.htm\">6-K, 22 Jul 2026</a>). His vehicle Planwise is owed 3.5–9% of any sale or licence of substantially all assets, and the company filed late-filing notices in six of the last seven years (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026051015/ea0287936-20f_tiziana.htm\">20-F FY2025, 1 May 2026</a>; <a href=\"https://data.sec.gov/submissions/CIK0001723069.json\">EDGAR filing index, 2 Dec 2026</a>).",
+  "<b>Valuation.</b> My $0.80 target is a probability-weighted scenario value (ESTIMATE). Bear, $0.35 (35%): a negative Alzheimer's readout, or a mixed one read as failure, and about $20M raised at $0.60. Base, $0.75 (50%): a mixed readout and about $20M raised at $0.85. Bull, $2.00 (15%): a clean drug-versus-placebo PET result, about $25M raised at $1.50 and the warrants exercised. Each 10 points of probability on a clean result moves the value by about $0.12 (Exhibits 1 and 10).",
+  "<b>Key risks to my view.</b> Upside: a clean Alzheimer's result (about 20%, worth about +35% on the day); a deal from the KAIMRC memorandum (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026100742/ea030581601ex99-1.htm\">6-K, 17 Sep 2026</a>) or the BIO-Europe talks (<a href=\"https://www.proactiveinvestors.com/companies/news/1101439/tiziana-life-sciences-to-advance-foralumab-partnering-talks-at-bio-europe-2026-1101439.html\">Proactive, Nov 2026</a>), about 10%; a takeover, 2%; or another insider-led raise near market, like January 2026's +15.9% day (<a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026004888/ea027314601ex99-1_tiziana.htm\">6-K, 16 Jan 2026</a>). Downside beyond my bear case: a pulled or deeply discounted financing and a Nasdaq bid-price notice (about 55%). All probabilities are ESTIMATES."
+ ],
+ "rating": {
+  "rating": "Sell",
+  "pt": "$0.80",
+  "price": "$1.00",
+  "downside": "−20.0%",
+  "note": "My view, not a broker rating (ESTIMATE)."
+ },
+ "scenarios": [
+  {
+   "key": "bear",
+   "name": "Bear",
+   "value": 0.35,
+   "prob": 35
+  },
+  {
+   "key": "base",
+   "name": "Base",
+   "value": 0.75,
+   "prob": 50
+  },
+  {
+   "key": "bull",
+   "name": "Bull",
+   "value": 2.0,
+   "prob": 15
+  }
+ ],
+ "pt_value": 0.8,
+ "key_data": [
+  [
+   "Market cap / EV",
+   "$130M / $127M",
+   "ESTIMATE: ~129.66M shares × $1.00; H1 2026 interim"
+  ],
+  [
+   "Shares / fully diluted",
+   "129.7M / 148.5M",
+   "ESTIMATE, from H1 2026 interim"
+  ],
+  [
+   "52-week closing range",
+   "$0.57 – $1.80",
+   "Yahoo, to 2 Dec 2026"
+  ],
+  [
+   "Cash, 30 Jun 2026",
+   "$3.18M",
+   "H1 2026 interim, 16 Oct 2026"
+  ],
+  [
+   "Founder stake (Cerrone)",
+   "34.93%",
+   "6-K, 22 Jul 2026"
+  ],
+  [
+   "Street: two active, both Buy",
+   "$8 / $10",
+   "BTIG 30 Nov; Lucid c. 1 Dec 2026"
+  ],
+  [
+   "Domicile / listing",
+   "Bermuda / Nasdaq CM",
+   "20-F FY2025, 1 May 2026"
+  ]
+ ],
+ "financials": {
+  "title": "Reported financials (US$M)",
+  "head": [
+   "Year to Dec",
+   "FY24",
+   "FY25",
+   "1H26"
+  ],
+  "rows": [
+   [
+    "R&amp;D",
+    "5.2",
+    "10.3",
+    "6.4"
+   ],
+   [
+    "G&amp;A",
+    "n/a",
+    "10.9",
+    "4.9"
+   ],
+   [
+    "Net loss",
+    "(11.9)",
+    "(18.4)",
+    "(12.4)"
+   ],
+   [
+    "Operating cash flow",
+    "(1.5)",
+    "(12.8)",
+    "(7.4)"
+   ],
+   [
+    "Financing cash flow",
+    "4.5",
+    "10.0",
+    "6.5"
+   ],
+   [
+    "Period-end cash",
+    "3.7",
+    "4.0",
+    "3.2"
+   ]
+  ],
+  "source": "Sources: <a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390025040218/ea0239559-20f_tiziana.htm\">20-F FY2024</a> (6 May 2025); <a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026051015/ea0287936-20f_tiziana.htm\">20-F FY2025</a> (1 May 2026); <a href=\"https://www.sec.gov/Archives/edgar/data/1723069/000121390026110270/ea030885001ex99-1.htm\">H1 2026 interim</a> (16 Oct 2026), which also gives FY25 comparatives. FY24 G&amp;A not found."
+ },
+ "perf_source": "Yahoo daily closes to 2 Dec 2026, from 2 Nov, 2 Sep and 3 Jun 2026 and 2 Dec 2025, the report's windows. Chart: 12 months, rebased to 100.",
+ "check_returns": {
+  "1m": 49.3,
+  "3m": 7.5,
+  "6m": -15.3,
+  "12m": -44.1
+ },
+ "chart_start": "2024-12-02",
+ "today_months": 5.09,
+ "today_label": "2 Dec 2026",
+ "charts_title": "Tiziana in five charts",
+ "charts_sub": "Prices are Yahoo Finance daily closes. Probabilities, scenario values and moves are my ESTIMATES.",
+ "catalyst_labels": {
+  "Equity raise": "Equity raise",
+  "2026 annual general meeting": "",
+  "FDA decision on orphan": "FDA orphan decision, MSA",
+  "AD Phase 2 topline": "Alzheimer's Ph2 topline",
+  "Full INFORM-MS": "Full INFORM-MS data",
+  "INFORM-MS open-label": "INFORM-MS extension data",
+  "FDA meeting on na-SPMS": "FDA meeting, na-SPMS",
+  "MSA patients 4–5": "MSA patients 4–5",
+  "Reporting:": "20-F and interim reports",
+  "Annual FDA safety": "FDA safety report",
+  "Partnering or licensing": "Partnering deal",
+  "Takeover": "Takeover",
+  "Record date for the IL-6": "IL-6 spin-out record date",
+  "Nasdaq minimum-bid": "Nasdaq bid-price notice",
+  "ALS BANYAN": ""
+ },
+ "event_labels": {
+  "Partnership or business development": "Partnership/BD",
+  "Intellectual property": "Patents/IP"
+ },
+ "runway_labels": [
+  [
+   "Cash only",
+   "{res}",
+   "mid-Sep 2026"
+  ],
+  [
+   "+ related-party receivables",
+   "{res} in total",
+   "end-Dec 2026"
+  ],
+  [
+   "+ $1.50 warrants exercised",
+   "{res} in total",
+   "c. May 2027"
+  ]
+ ],
+ "exhibits": {
+  "rr": {
+   "title": "My $0.80 target sits 20% below the $1.00 close; only the bull case, a clean Alzheimer's result, clears today's price",
+   "sub": "TLSA daily close (US$) and 12-month scenario values with their weights (ESTIMATE)",
+   "source": "Yahoo Finance daily closes (retrieved 2–3 Dec 2026); scenario values and weights are my ESTIMATES."
+  },
+  "cat": {
+   "title": "The raise and the controlled readouts carry the negative expected value",
+   "sub": "Probability-weighted day-0 move by catalyst over the next 12 months, in rough order of timing, unscheduled events last (ESTIMATE)",
+   "source": "the catalyst scenario table in this note; all values are my ESTIMATES."
+  },
+  "ev": {
+   "title": "News spikes fade: the median 20-day move is negative for every event type except insider buying",
+   "sub": "Median close-to-close move on day 0 and over 20 sessions; 210 SEC-filed events, 2018–2026 (events per type)",
+   "source": "Yahoo Finance daily closes against SEC EDGAR filing dates (CIK 1723069), computed 3 Dec 2026."
+  },
+  "rw": {
+   "title": "Cash alone ran out around mid-September on my estimate; receivables and warrants reach about May 2027",
+   "sub": "Months of runway from 30 Jun 2026 at the H1 2026 burn of $1.23M a month (ESTIMATE)",
+   "source": "H1 2026 interim (16 Oct 2026); runway is my ESTIMATE."
+  },
+  "dil": {
+   "title": "A $15–25M raise at $0.80–0.85 adds 14–24% to the share count before warrants; at November's lows, 19–32%",
+   "sub": "New shares as % of the current ~129.66M, by financing scenario at a $1.00 reference (ESTIMATE)",
+   "source": "my ESTIMATES; share count from the H1 2026 interim (16 Oct 2026) and later filings.",
+   "names": [
+    "New shares",
+    "With 1:1 warrants"
+   ]
+  }
+ },
+ "col_widths": {
+  "Catalyst|Expected timing": [
+   12,
+   15,
+   13,
+   11,
+   13,
+   9,
+   27
+  ],
+  "Broker action|Date": [
+   25,
+   15,
+   12,
+   27,
+   21
+  ]
+ },
+ "body_charts": [
+  {
+   "after_heading": "History of share-price moves on news",
+   "title": "TLSA daily close since the Nasdaq listing, in current shares (US$, log scale)",
+   "log": true,
+   "events": [
+    {
+     "date": "2018-11-20",
+     "n": 1,
+     "label": "Nasdaq ADS listing; first close $1.67 split-adjusted"
+    },
+    {
+     "date": "2020-03-11",
+     "n": 2,
+     "label": "About $10M ADS offering: +95.5%"
+    },
+    {
+     "date": "2020-07-31",
+     "n": 3,
+     "label": "All-time closing high $6.99; $57.25M offering: +41.2%"
+    },
+    {
+     "date": "2021-10-21",
+     "n": 4,
+     "label": "Bermuda scheme effective: −9.6%"
+    },
+    {
+     "date": "2022-03-10",
+     "n": 5,
+     "label": "First SPMS expanded-access patient: +31.5%"
+    },
+    {
+     "date": "2023-08-15",
+     "n": 6,
+     "label": "AD IND cleared: +36.7%"
+    },
+    {
+     "date": "2024-03-27",
+     "n": 7,
+     "label": "All-time closing low $0.42",
+     "pos": "below"
+    },
+    {
+     "date": "2024-07-24",
+     "n": 8,
+     "label": "Fast Track in na-SPMS: +11.1%"
+    },
+    {
+     "date": "2026-11-02",
+     "n": 9,
+     "label": "INFORM-MS topline: −16.2%",
+     "pos": "below"
+    },
+    {
+     "date": "2026-11-30",
+     "n": 10,
+     "label": "MSA three-patient data: +38.0%"
+    }
+   ],
+   "caption": "Yahoo Finance daily closes, retrieved 2–3 Dec 2026, adjusted for the October 2019 and July 2020 ADS ratio changes (factors 4.998 and 2.499) so all prices are per current common share; event dates from SEC EDGAR."
+  }
+ ],
+ "table_exhibits": [
+  {
+   "match": "Item|Value",
+   "title": "Tiziana at a glance",
+   "source": "as cited in the table."
+  },
+  {
+   "match": "Catalyst|Expected timing",
+   "title": "Catalyst scenarios: a raise is near-certain before the Alzheimer's readout",
+   "source": "company filings, ClinicalTrials.gov and outlets as cited; probabilities and moves are my ESTIMATES."
+  },
+  {
+   "match": "TLSA event type",
+   "title": "Day-0 pops fade: TLSA's median moves by event type, 2018–2026",
+   "source": ""
+  },
+  {
+   "match": "AD outcome",
+   "title": "How the Alzheimer's outcome maps onto my scenarios",
+   "source": "my ESTIMATES."
+  },
+  {
+   "match": "12-month scenario",
+   "title": "Scenario analysis: bear $0.35, base $0.75 and bull $2.00",
+   "source": "my ESTIMATES; share count from the H1 2026 interim (16 Oct 2026)."
+  },
+  {
+   "match": "Firm|Status",
+   "title": "Street coverage: two active Buys, three dormant ratings and issuer-paid research",
+   "source": "as cited in the table."
+  },
+  {
+   "match": "Risk|Evidence",
+   "title": "Key risks to holders at $1.00",
+   "source": "as cited; likelihoods and price consequences are my ESTIMATES."
+  },
+  {
+   "match": "Programme|Design",
+   "title": "Foralumab programmes, data so far and next steps",
+   "source": "ClinicalTrials.gov and company filings, as cited."
+  },
+  {
+   "match": "Milestone|Guidance",
+   "title": "Guidance track record: near-term milestones held, longer-dated ones slipped",
+   "source": "company releases as cited; slips are my ESTIMATES."
+  },
+  {
+   "match": "$000",
+   "title": "Balance sheet: liabilities exceeded assets at 30 June 2026",
+   "source": ""
+  },
+  {
+   "match": "Runway scenario",
+   "title": "Runway scenarios from 30 June 2026",
+   "source": "H1 2026 interim (16 Oct 2026); my ESTIMATES."
+  },
+  {
+   "match": "Financing|Terms",
+   "title": "Financing history and day-0 reactions",
+   "source": "SEC filings as cited; day-0 moves computed from Yahoo Finance daily closes."
+  },
+  {
+   "match": "Dilution scenario",
+   "title": "Dilution scenarios at a $1.00 reference",
+   "source": "my ESTIMATES."
+  },
+  {
+   "match": "Enterprise value of the deal",
+   "title": "Planwise's tiered payout on a sale or licence of substantially all assets",
+   "source": "20-F FY2025 (1 May 2026); payouts are my ESTIMATES."
+  },
+  {
+   "match": "Date|Event",
+   "title": "Share-price reactions to the main news since 2018",
+   "source": "Yahoo Finance daily closes (computed); filings as cited."
+  },
+  {
+   "match": "Item|News-reported",
+   "title": "Computed moves versus news-reported figures",
+   "source": "outlets as cited; computed series from Yahoo Finance daily closes."
+  },
+  {
+   "match": "Broker action|Date",
+   "title": "Street calls on TLSA and what followed: brief moves, and no target reached",
+   "source": ""
+  }
+ ],
+ "disclaimer": "<b>Disclosures.</b> Independent research by Bilaal Raja, compiled on 3 December 2026 from public SEC filings, company releases, ClinicalTrials.gov records and Yahoo Finance prices. This note is not produced by, or affiliated with, any bank or broker; the rating and price target are my own view, not a broker rating. This is not investment advice. Every forward-looking figure is an estimate and is labelled ESTIMATE; computed price moves are close-to-close on Yahoo daily closes. Check figures against the cited primary sources before relying on them.",
+ "perf_bases": {
+  "1m": "2026-11-02",
+  "3m": "2026-09-02",
+  "6m": "2026-06-03",
+  "12m": "2025-12-02"
+ },
+ "check_xbi": {
+  "12m": 38.7
+ },
+ "rating_label": "Rating",
+ "extra_css": ".mast .r b { color: #0e3d7e; font-weight: 700; letter-spacing: 0.01em; }"
+}
